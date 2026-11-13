@@ -21,8 +21,6 @@ Clarity-FFI/
 ```
 
 ## Installing the program
-### Through installer (recommended):
-+ Installer will be made soon!
 ### Through source:
 ```bash
 git clone https://github.com/a-yc/Clarity-FFI.git
