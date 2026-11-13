@@ -44,5 +44,12 @@ git clone https://github.com/a-yc/Clarity-FFI.git
 + Rename main.exe into backend.exe
 + After your done, run ClarityUI! 
 
+# ⚠️ Disclaimer
 
-### If there are any issues, message me.
+There isnt many customizable options... actually none at all.
+
+This is because this program was made from my opinion on the functionality of it.
+
+If you prefer more to it, or for it to handle things a certain way, then be my guest! It is open source!
+
+### If there are any issues in installing and whatnot, message me.
