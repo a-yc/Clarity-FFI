@@ -1,7 +1,7 @@
 # 🚀 Clarity-FFI
 A lightweight fastflag injector for Roblox. Project made for friends.
 
-### A modern, high-performance _fastflag injector_ for __Roblox__. UI made in C# WPF, and backend made in c++
+### A modern, high-performance _fastflag injector_ for __Roblox__. Written in C# and C++
 
 ## Features:
 + __Offsets update automatically on wpf initialization.__
@@ -18,6 +18,19 @@ Clarity-FFI/
 │   ├── main.cpp              # C++ Backend Injector Logic
 │   ├── fflag_handler.cpp     # Memory Mapping & Offset 
 │   └── fflag_handler.hpp     # Dynamic Offset Definitions
+```
+## Release structure:
+```python
+Clarity-FFI/
+├──Backend.exe # Injector logic. (C++)
+├──ClarityUi.exe # This is the main executable (C#)
+└──ClarityUI.dll # dependacy for ClarityUI
+└──ClarityUI.deps.json dependacy for ClarityUI
+└──ClarityUI.runtimeconfig.json dependacy for ClarityUI
+├──fflags.hpp # fflag offsets, should get updated automatically on init of the ui.
+├──active_injection_preset.json # safe injection logic
+├── Presets/
+    ├── ...
 ```
 
 ## Installing the program
