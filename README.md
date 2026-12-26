@@ -1,56 +1,41 @@
-# 🚀 Clarity-FFI
-A lightweight fastflag injector for Roblox. Project made for friends.
+# 🚀 Clarity FFI
 
-### A modern, high-performance _fastflag injector_ for __Roblox__. Written in C# and C++
+### A modern, high-performance, windows _fastflag injector_ for __Roblox__. 
++ Functionality written in C++
++ User interface written in C#
 
-## Features:
-+ __Offsets update automatically on wpf initialization.__
-+ __Preset manager__
-+ __Beautiful ui... in my opinion :!__
+# 🦈 Features
++ __Minimal UI__. No clutter what so ever.
++ __Fast injection__. The fastest in the market right now. (thanks c++)
++ __Built in flag editor__. Easy and quick changes!
++ __Preset management__. Save what you want.
++ __Auto-save editor flags__. Dont need to save current flags while exiting the program.
++ __Live injection status__. View success rate of injection.
++ __Live backend output__. See what the backends output in real time. (disclaimer, EXTREMELY fast! 😉)
+    + __Togglable output__. For those who dont care.
++ __Auto-updating offsets__. Auto updates offsets from vexor.
+#### This program is in extremely early stages. It currently does not support anything other than .json files and 1 line flags.
 
-## Project structure:
-```python
-Clarity-FFI/
-├── UI/
-│   ├── MainWindow.xaml       # WPF User Interface Layout
-│   └── MainWindow.xaml.cs    # UI Logic, Preset Handling, and offset auto-Updater
-├── Src/
-│   ├── main.cpp              # C++ Backend Injector Logic
-│   ├── fflag_handler.cpp     # Memory Mapping & Offset 
-│   └── fflag_handler.hpp     # Dynamic Offset Definitions
-```
-## Release structure:
-```python
-Clarity-FFI/
-├──Backend.exe # Injector logic. (C++)
-├──ClarityUi.exe # This is the main executable (C#)
-└──ClarityUI.dll # dependacy for ClarityUI
-└──ClarityUI.deps.json # dependacy for ClarityUI
-└──ClarityUI.runtimeconfig.json # dependacy for ClarityUI
-├──fflags.hpp # fflag offsets, should get updated automatically on init of the ui.
-├──active_injection_preset.json # safe injection logic
-├── Presets/ # Folder which holds json presets made by the user.
-    ├── ...
-```
-Ps: If you want to have a "backup" of your flags, presets folder keeps them.
+#### ‼️ Though the injection rates may seem small, it is extremely efficient. Clarity injects only what matters. It skips string flags completely, and doesn't fake an injection when it doesn't find a offset. Clarity injects what is possible to the max.
 
-## Installing the program
-### Through source:
-```bash
-git clone https://github.com/a-yc/Clarity-FFI.git
-```
-+ Compile the files of each folder from x64 release. Then, merge the files together──like how it is shown in Release structure.
-    + Presets folder, fflags.hpp, and active_injection_preset.json will be made automatically after first run of the program.
-    
-+ Rename main.exe into backend.exe
-+ After your done, run ClarityUI! 
+# 🛠️ Built with:
++ C++: FastFlag injection backend
++ C# / WPF: Desktop user interface
++ Vexor: FastFlag offsets ([vexor fflags](https://getvexor.fyi/fflags.hpp))
++ WEAO: Roblox version information ([weao](https://weao.xyz/))
 
 # ⚠️ Disclaimer
+This program, though it isn't right now, can be bannable in the future. The reason it's [almost entirely] safe is because Roblox Hyperion does _not_ detect external memory writing/reading. However, this can change at any point.
++ At that: I do not condone any sort of cheating whatsoever.
 
-There isnt many customizable options... actually none at all.
+#
+### If there are any issues, message me.
+I am reachable at:
++ Github!
++ Discord: @galaxyunicorn._ (aint that just beautiful)
 
-This is because this program was made from my opinion on the functionality of it.
 
-If you prefer more to it, or for it to handle things a certain way, then be my guest! It is open source!
+(source code will be uploaded eventually)
 
-### If there are any issues in installing and whatnot, message me.
+# 
+_Made with 💜 for friends._
