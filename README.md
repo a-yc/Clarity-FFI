@@ -14,7 +14,8 @@
 + __Live backend output__. See what the backends output in real time. (disclaimer, EXTREMELY fast! 😉)
     + __Togglable output__. For those who dont care.
 + __Auto-updating offsets__. Auto updates offsets from vexor.
-#### This program is in extremely early stages. It currently does not support anything other than .json files and 1 line flags.
++ __Format compatibility__. Supports multiple json formats including array flags.
++ __Duplication handling__. Lets users easily handle duplicates in their flags.
 
 #### ‼️ Though the injection rates may seem small, it is extremely efficient. Clarity injects only what matters. It skips string flags completely, and doesn't fake an injection when it doesn't find a offset. Clarity injects what is possible to the max.
 
